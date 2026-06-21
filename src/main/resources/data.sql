@@ -1,0 +1,2 @@
+INSERT INTO employees (name, email, password, role) VALUES ('Admin User', 'admin@example.com', 'admin123', 'ADMIN');
+INSERT INTO employees (name, email, password, role) VALUES ('Regular User', 'user@example.com', 'user123', 'USER');
